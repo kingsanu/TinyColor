@@ -4,6 +4,6 @@ Icon?
 Thumbs.db
 node_modules
 .idea
-.vscode
 cov_profile
 cov_profile.lcov
+config.bat
